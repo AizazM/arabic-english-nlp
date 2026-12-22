@@ -1,0 +1,14 @@
+{
+  "name": "arabic-english-nlp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Arabic text normalization, mixed-script detection, sentiment evidence, and document matching.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  }
+}
